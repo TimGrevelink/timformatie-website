@@ -107,7 +107,7 @@ export const REDIRECTS = {
   '/blog/': '/',
   '/blogs/': '/',
   '/nieuw-teamlid/': '/',
-  '/setup-atlas-on-google-cloud/': '/',
+  '/setup-atlas-on-google-cloud/': '/omop.html',
   '/category/blog/': '/',
   '/category/nieuws/': '/',
   '/category/geen-categorie/': '/',
