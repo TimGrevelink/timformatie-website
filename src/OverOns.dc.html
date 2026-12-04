@@ -23,13 +23,14 @@
   html{scroll-behavior:smooth}
   @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   @media(max-width:1000px){ [data-team]{grid-template-columns:repeat(2,1fr) !important;gap:34px 22px !important} }
+  @media(max-width:1000px){ [data-team]>figure:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 11px)} }
   @media(max-width:900px){
     [data-cols]{grid-template-columns:1fr !important}
     [data-nav]{display:none !important}
     [data-sec]{padding-left:22px !important;padding-right:22px !important}
     [data-h1]{font-size:clamp(44px,12vw,72px) !important}
   }
-  @media(max-width:560px){ [data-team]{gap:26px 16px !important} }
+  @media(max-width:560px){ [data-team]{gap:26px 16px !important} [data-team]>figure:last-child:nth-child(odd){width:calc(50% - 8px)} }
   @media(prefers-reduced-motion:reduce){ [data-track]{animation:none !important} }
 </style>
 <script type="application/ld+json">
@@ -83,7 +84,7 @@
       <p data-en="Click on someone to read their story." style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.04em;color:rgba(15,42,61,0.55);margin:0 0 6px;display:inline-flex;align-items:center;gap:9px;"><span style="width:8px;height:8px;border-radius:50%;background:#5EE3B1;"></span>Klik op iemand voor het verhaal.</p>
     </div>
 
-    <div data-reveal="" data-team="" style="display:grid;grid-template-columns:repeat(4,1fr);gap:46px 30px;">
+    <div data-reveal="" data-team="" style="display:grid;grid-template-columns:repeat(3,1fr);gap:46px 30px;max-width:1000px;margin:0 auto;">
 
       <figure style="margin:0;">
         <button type="button" data-open="tania" aria-label="Lees meer over Tania Keijzer" style="display:block;width:100%;border:none;background:none;padding:0;cursor:pointer;position:relative;">
